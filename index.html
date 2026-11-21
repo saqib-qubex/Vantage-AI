@@ -4,11 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <title>VantageAI — The automated patient operating system</title>
     <meta name="description" content="The automated patient operating system for 1–5 provider independent medical and dental practices. Mira on the phone, Healix in the CRM, coverage on the chart — one patient, one thread.">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#0a0a0a">
     <link rel="canonical" href="https://getvantage.tech/">
+    <link rel="preload" as="image" href="/assets/logo.png" fetchpriority="high">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
@@ -16,13 +19,16 @@
     <meta property="og:title" content="VantageAI — The automated patient operating system">
     <meta property="og:description" content="The automated patient operating system for 1–5 provider independent medical and dental practices. Mira on the phone, Healix in the CRM, coverage on the chart — one patient, one thread.">
     <meta property="og:url" content="https://getvantage.tech/">
-    <meta property="og:image" content="https://getvantage.tech/assets/logo.png">
+    <meta property="og:image" content="https://getvantage.tech/assets/og-share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="VantageAI">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="VantageAI — The automated patient operating system">
     <meta name="twitter:description" content="The automated patient operating system for 1–5 provider independent medical and dental practices. Mira on the phone, Healix in the CRM, coverage on the chart — one patient, one thread.">
-    <meta name="twitter:image" content="https://getvantage.tech/assets/logo.png">
+    <meta name="twitter:image" content="https://getvantage.tech/assets/og-share.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -142,8 +148,8 @@
     <header class="navbar">
         <div class="container">
             <div class="nav-wrapper">
-                <a href="index.html" class="logo">
-                    <img src="assets/logo.png" alt="Vantage" height="32">
+                <a href="/" class="logo">
+                    <img src="/assets/logo.png" alt="Vantage" width="134" height="32" fetchpriority="high" decoding="async">
                 </a>
 
                 <nav class="nav-menu">
@@ -228,8 +234,32 @@
                         </div>
                     </div> -->
 
-                    <a href="pricing.html" class="nav-link">Pricing</a>
-                    <a href="blog/" class="nav-link">Blog</a>
+
+                    <div class="nav-dropdown">
+                        <button class="nav-link dropdown-toggle" type="button">
+                            Integrations
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="/integrations/open-dental/" class="dropdown-item">
+                                <i class="fas fa-link" aria-hidden="true"></i>
+                                <div>
+                                    <strong>Open Dental</strong>
+                                    <span>Practice system</span>
+                                </div>
+                            </a>
+                            <a href="/integrations/eclinicalworks/" class="dropdown-item">
+                                <i class="fas fa-link" aria-hidden="true"></i>
+                                <div>
+                                    <strong>eClinicalWorks</strong>
+                                    <span>Practice system</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <a href="/pricing.html" class="nav-link">Pricing</a>
+                    <a href="/blog/" class="nav-link">Blog</a>
                 </nav>
 
                 <div class="nav-actions">
@@ -257,9 +287,16 @@
                 <a href="revops.html#control">HIPAA Compliant</a>
                 <a href="insurance-eligibility.html">Insurance Eligibility</a>
             </div>
+            
             <div class="mobile-menu-section">
-                <a href="pricing.html">Pricing</a>
-                <a href="blog/">Blog</a>
+                <h3>Integrations</h3>
+                <a href="/integrations/open-dental/">Open Dental</a>
+                <a href="/integrations/eclinicalworks/">eClinicalWorks</a>
+            </div>
+
+            <div class="mobile-menu-section">
+                <a href="/pricing.html">Pricing</a>
+                <a href="/blog/">Blog</a>
             </div>
             <div class="mobile-menu-actions">
                 <button class="btn-primary" data-open-lead>Contact Us</button>
@@ -959,8 +996,8 @@
                 </div>
                 <div class="footer-column">
                     <h4>Integrations</h4>
-                    <a href="https://www.eclinicalworks.com" target="_blank" rel="noopener noreferrer">eClinicalWorks</a>
-                    <a href="https://www.opendental.com" target="_blank" rel="noopener noreferrer">Open Dental</a>
+                    <a href="/integrations/eclinicalworks/">eClinicalWorks</a>
+                    <a href="/integrations/open-dental/">Open Dental</a>
                     <a href="https://www.curogram.com" target="_blank" rel="noopener noreferrer">Curogram</a>
                     <span class="footer-text">Epic</span>
                     <span class="footer-text">Cerner</span>
@@ -972,16 +1009,16 @@
                     <a href="revops.html">Platform Overview</a>
                     <a href="revops.html#capture">Revenue Capture</a>
                     <a href="revops.html#intelligence">AI Assistant</a>
-                    <a href="blog/">Blog</a>
+                    <a href="/blog/">Blog</a>
                     <a href="sms-consent.html">SMS Consent</a>
                     <a href="privacy.html">Privacy Policy</a>
                 </div>
                 <div class="footer-column">
                     <h4>Company</h4>
-                    <a href="index.html">Home</a>
+                    <a href="/">Home</a>
                     <a href="revops.html">Revenue Operations</a>
                     <a href="insurance-eligibility.html">Insurance Eligibility</a>
-                    <a href="blog/">Blog</a>
+                    <a href="/blog/">Blog</a>
                     <a href="pricing.html">Pricing</a>
                 </div>
                 <div class="footer-column">
@@ -996,13 +1033,13 @@
 
             <div class="footer-bottom">
                 <div class="footer-logo">
-                    <img src="assets/logo.png" alt="Vantage" height="24" loading="lazy" decoding="async">
+                    <img src="assets/logo.png" alt="Vantage" width="101" height="24" loading="lazy" decoding="async">
                 </div>
                 <p class="footer-copyright">&copy; 2026 QubeX, Inc. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>

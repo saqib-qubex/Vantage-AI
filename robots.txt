@@ -4,7 +4,6 @@
 User-agent: *
 Allow: /
 Disallow: /checkout.html
-Disallow: /pricing_old.html
 
 # --- AI / LLM crawlers (explicitly allowed) ---
 # OpenAI / ChatGPT

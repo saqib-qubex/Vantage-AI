@@ -33,6 +33,8 @@ HIPAA-aware workflows, BAA, audit logging. Quiet hours and consent for outbound 
 - [Revenue operations (platform detail)](https://getvantage.tech/revops.html): Capture / convert / retain detail
 - [Pricing](https://getvantage.tech/pricing.html): Commercial plans
 - [Privacy](https://getvantage.tech/privacy.html) · [Terms](https://getvantage.tech/terms.html) · [SMS consent](https://getvantage.tech/sms-consent.html)
+- [Open Dental integration](https://getvantage.tech/integrations/open-dental/)
+- [eClinicalWorks integration](https://getvantage.tech/integrations/eclinicalworks/)
 
 ## Contact
 
