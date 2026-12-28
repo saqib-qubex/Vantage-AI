@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FAF7F0"/>
+  <defs>
+    <radialGradient id="g" cx="78%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#14532D"/>
+      <stop offset="55%" stop-color="#0F1411"/>
+    </radialGradient>
+  </defs>
+  <rect x="720" y="0" width="480" height="630" fill="url(#g)"/>
+  <text x="72" y="168" fill="#14532D" font-family="Inter, Helvetica, sans-serif" font-size="18" font-weight="500" letter-spacing="4">VANTAGEAI</text>
+  <text x="72" y="268" fill="#1C1917" font-family="Georgia, serif" font-size="56">The operating system</text>
+  <text x="72" y="340" fill="#14532D" font-family="Georgia, serif" font-size="56" font-style="italic">behind the practice</text>
+  <text x="72" y="430" fill="#57534E" font-family="Inter, Helvetica, sans-serif" font-size="22">Medical · Dental · Immigration Law</text>
+  <text x="72" y="548" fill="#57534E" font-family="Inter, Helvetica, sans-serif" font-size="16">getvantage.tech</text>
+  <text x="780" y="280" fill="#86EFAC" font-family="Inter, Helvetica, sans-serif" font-size="16" font-weight="500" letter-spacing="3">TWO INDUSTRIES</text>
+  <text x="780" y="340" fill="#FAF7F0" font-family="Georgia, serif" font-size="28">Capture. Convert.</text>
+  <text x="780" y="382" fill="#FAF7F0" font-family="Georgia, serif" font-size="28">Stay supervised.</text>
+</svg>
