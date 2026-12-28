@@ -33,6 +33,26 @@
     font-size: 17px;
     line-height: 28px;
     -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  [data-theme='legal'] main,
+  [data-theme='legal'] section {
+    overflow-x: clip;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  [data-theme='legal'] #stokes {
+    isolation: isolate;
+    z-index: 0;
+  }
+
+  [data-theme='legal'] #ethics {
+    isolation: isolate;
+    z-index: 1;
   }
 
   [data-theme='legal'] *,
@@ -43,6 +63,12 @@
 
   html {
     scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    overscroll-behavior-x: none;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -186,6 +212,16 @@
     white-space: normal;
     overflow: visible;
     text-overflow: unset;
+  }
+
+  /* Isolate Stokes comparison so iOS overscroll cannot shift sibling sections. */
+  .stokes-compare-scroll {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
   }
 }
 

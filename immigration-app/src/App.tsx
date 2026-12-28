@@ -13,12 +13,12 @@ const FinalCta = lazy(() => import('./components/FinalCta'))
 
 export default function App() {
   return (
-    <div data-theme="legal">
+    <div data-theme="legal" className="min-w-0 max-w-full overflow-x-clip">
       <a href="#main-content" className="skip-link">
         Skip to main content
       </a>
       <Header />
-      <main id="main-content">
+      <main id="main-content" className="min-w-0 max-w-full overflow-x-clip">
         <Hero />
         <TrustStrip />
         <Suspense fallback={null}>

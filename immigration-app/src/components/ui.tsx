@@ -22,9 +22,16 @@ export function Section({
 }) {
   const dark = tone === 'obsidian'
   return (
-    <section id={id} className={dark ? 'relative bg-obsidian text-cream' : 'relative bg-cream text-ink'}>
+    <section
+      id={id}
+      className={
+        dark
+          ? 'relative z-0 min-w-0 overflow-x-clip bg-obsidian text-cream'
+          : 'relative z-0 min-w-0 overflow-x-clip bg-cream text-ink'
+      }
+    >
       {!dark && <div className="hairline-grid" aria-hidden="true" />}
-      <div className={`relative mx-auto max-w-[1200px] px-6 py-20 md:py-32 ${className}`}>{children}</div>
+      <div className={`relative mx-auto min-w-0 max-w-[1200px] px-6 py-20 md:py-32 ${className}`}>{children}</div>
     </section>
   )
 }
@@ -37,10 +44,14 @@ export function PrimaryButton({
   href,
   children,
   onDark = false,
+  onClick,
+  className = '',
 }: {
   href: string
   children: ReactNode
   onDark?: boolean
+  onClick?: () => void
+  className?: string
 }) {
   const cls = onDark
     ? 'bg-cream text-ink hover:bg-white visited:text-ink focus-dark'
@@ -48,7 +59,8 @@ export function PrimaryButton({
   return (
     <a
       href={href}
-      className={`inline-flex items-center justify-center rounded-full px-5 py-3 text-[15px] font-medium no-underline transition-colors ${cls}`}
+      onClick={onClick}
+      className={`inline-flex min-h-11 items-center justify-center rounded-full px-5 py-3 text-[15px] font-medium no-underline transition-colors ${cls} ${className}`}
     >
       {children}
     </a>

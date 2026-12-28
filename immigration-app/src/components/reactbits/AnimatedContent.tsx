@@ -112,16 +112,20 @@ const AnimatedContent = ({
       }
 
       const from: gsap.TweenVars = {
-        [axis]: distance * sign,
+        x: horizontal ? distance * sign : 0,
+        y: horizontal ? 0 : distance * sign,
         scale,
-        opacity: animateOpacity ? initialOpacity : 1
+        opacity: animateOpacity ? initialOpacity : 1,
+        force3D: false
       };
       const to: gsap.TweenVars = {
-        [axis]: 0,
+        x: 0,
+        y: 0,
         scale: 1,
         opacity: 1,
         duration,
-        ease
+        ease,
+        force3D: false
       };
 
       if (blur > 0) {
@@ -148,7 +152,11 @@ const AnimatedContent = ({
 
       const settle = () => {
         if (scrub) return;
-        gsap.set(targets, { clearProps: mask ? 'filter,transform,maskImage,webkitMaskImage' : 'filter,transform' });
+        gsap.set(targets, {
+          x: 0,
+          y: 0,
+          clearProps: mask ? 'filter,transform,maskImage,webkitMaskImage,x,y' : 'filter,transform,x,y'
+        });
       };
 
       const disappear = () => {
