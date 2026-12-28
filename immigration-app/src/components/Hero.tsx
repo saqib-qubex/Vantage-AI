@@ -31,8 +31,8 @@ export default function Hero() {
             />
           )}
           <p className="mt-6 max-w-[540px] text-[17px] leading-7 text-cream/75">
-            Spoken interview rehearsal grounded in each client&apos;s confirmed facts, plus voice intake, a
-            consultation scribe and an in-CRM assistant, built for solo and boutique immigration firms.
+            Clients practice out loud. Consults land on your calendar. You keep judgment — for solo and
+            boutique immigration firms.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <PrimaryButton href={WALKTHROUGH_HREF} onDark>

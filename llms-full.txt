@@ -11,7 +11,7 @@
 
 ## One-sentence definition
 
-VantageAI is the operating system behind independent practices: it captures every inbound, converts it to booked work, and keeps one person on one thread — HIPAA-aware for medical and dental, attorney-supervised for immigration law.
+VantageAI fills the calendar for independent practices: every inbound becomes booked work, one person stays on one thread — HIPAA-aware for medical and dental, attorney-supervised for immigration law.
 
 ## Industries
 
@@ -53,16 +53,16 @@ Writes back to systems in use today: eClinicalWorks, Open Dental, Curogram. Epic
 ## FAQ (verbatim with the homepage)
 
 **What is VantageAI?**  
-VantageAI is the operating system behind independent practices. For medical and dental, Mira answers calls and books on the chart, Healix runs admin in the CRM, and eligibility puts coverage on the chart before the visit. For immigration law, the same workspace runs firm-supervised interview rehearsal, voice intake, and a consultation scribe.
+VantageAI fills the calendar for independent practices. Clinics: every inbound call booked on the chart, coverage known before they sit down. Firms: interview-ready clients, supervised by the attorney. The product never replaces professional judgment.
 
 **Which industries does VantageAI serve?**  
-Independent medical and dental practices with 1–5 providers, and solo or boutique immigration law firms. Each industry has its own product surface — the medical platform and VantageAI for Immigration Law.
+Independent 1–5 provider medical and dental practices, and solo or boutique immigration law firms. Clinics fill more chairs. Firms send clients in interview-ready.
 
 **Is VantageAI HIPAA compliant?**  
-For medical and dental, yes. VantageAI runs on HIPAA-aware workflows with enforced patient consent, quiet hours, and full audit logging. Immigration workflows are attorney-supervised: the product never gives legal advice, and recording consent is logged.
+For medical and dental, workflows are HIPAA-aware: consent, quiet hours, and a full audit log so you can supervise every action. Immigration is attorney-supervised: never legal advice, recording consent logged.
 
 **How does inbound voice work?**  
-Mira answers inbound calls 24/7. In clinic, she identifies the patient, books or reschedules on the live chart, and can run missed-call callback. In an immigration firm, she identifies the inquiry type and preferred language and books consultations onto the firm's calendar.
+Mira answers 24/7. In clinic, the call becomes a booked visit on the live chart. In a firm, the inquiry becomes a consultation on the calendar. Nothing sits in voicemail.
 
 **Which systems does VantageAI integrate with?**  
 Medical and dental currently integrate with eClinicalWorks, Open Dental, and Curogram. Epic, Cerner, and Athenahealth support is coming soon. Immigration rehearsal is grounded in the firm's confirmed fact sheet and calendar.
@@ -71,7 +71,7 @@ Medical and dental currently integrate with eClinicalWorks, Open Dental, and Cur
 Independent 1–5 provider medical and dental practices, and solo or boutique immigration firms. Not a DSO, hospital, or Big Law enterprise motion.
 
 **How is VantageAI different from an AI receptionist?**  
-VantageAI is the operating system behind the practice, not a call-bucket SKU. Mira answers inbound, but Healix runs admin in the CRM, eligibility puts coverage on the chart (medical and dental), and immigration firms get supervised interview rehearsal and a consultation scribe. One person, one thread.
+An AI receptionist takes messages. VantageAI puts the visit or consult on the calendar, keeps one thread on the person, and leaves judgment with you. Clinics also get coverage on the chart. Firms get supervised interview rehearsal and a consultation scribe.
 
 **Does VantageAI give medical or legal advice?**  
 No. The product never replaces professional judgment. Medical and dental workflows are HIPAA-aware and staff-supervised. Immigration rehearsal is attorney-supervised, grounded in the firm's confirmed fact sheet, and never gives legal advice.

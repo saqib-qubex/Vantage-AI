@@ -5,26 +5,26 @@ import { Eyebrow, Reveal, Section } from './ui'
 
 const CARDS = [
   {
-    title: 'Interview Rehearsal Agent',
+    title: 'Clients practice the interview out loud',
     flagship: true,
-    body: 'Clients practice their USCIS interview out loud, with an AI officer that asks questions from your staff-confirmed fact sheet. You assign the rounds and review the results.',
+    body: 'An AI officer asks from your staff-confirmed fact sheet. You assign the rounds and review the results — never legal advice.',
     href: '#rehearsal',
-    link: 'Explore rehearsal',
+    link: 'See how rehearsal works',
   },
   {
-    title: 'Mira — Voice Intake & Consultation Booking',
+    title: 'Consults land on your calendar',
     flagship: false,
-    body: "Mira answers inbound calls from prospective clients, identifies the inquiry type and preferred language, and books consultations straight onto your firm's calendar, so new matters don't stall in voicemail.",
+    body: "Mira answers inbound calls, identifies the inquiry and language, and books the consult onto the firm calendar. New matters don't stall in voicemail.",
   },
   {
-    title: 'Aria — Consultation & Meeting Scribe',
+    title: 'You stay present. The consult is already written.',
     flagship: false,
-    body: 'Aria turns consultations, prep sessions and internal strategy meetings into structured summaries and action items for attorney review. Stay present with your client instead of taking notes.',
+    body: 'Aria turns consultations, prep sessions and strategy meetings into structured summaries for attorney review. Stay with the client instead of taking notes.',
   },
   {
-    title: 'Healix — In-CRM Practice Assistant',
+    title: 'Prep in seconds, not another file hunt',
     flagship: false,
-    body: 'Ask Healix about matters, call logs and client histories in your workspace, and prep for a consultation or interview in seconds.',
+    body: 'Ask Healix about matters, call logs and client histories in your workspace. Walk into the consult already briefed.',
   },
 ]
 
@@ -49,10 +49,10 @@ export default function PlatformSuite() {
     <Section id="platform" tone="obsidian">
       <Reveal>
         <Eyebrow onDark>The platform</Eyebrow>
-        <h2 className="display-h2 mt-4 max-w-[18ch] text-cream">One workspace for the whole client journey.</h2>
+        <h2 className="display-h2 mt-4 max-w-[18ch] text-cream">Interview-ready clients. You stay in the room.</h2>
         <p className="mt-5 max-w-[640px] text-[17px] leading-7 text-cream/70">
-          From the first phone call to the interview room, VantageAI handles the repetitive work so your attorneys can
-          spend their time on judgment.
+          From the first call to the interview, the calendar fills and the file stays current — without replacing
+          your judgment.
         </p>
       </Reveal>
       <div className="mt-12 grid gap-5 md:grid-cols-2">
