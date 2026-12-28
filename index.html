@@ -30,6 +30,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="styles.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/rb/rb-islands.css?v=1">
 
     <!-- Structured data -->
     <script type="application/ld+json">
@@ -294,6 +295,7 @@
     <main id="main-content">
         <!-- Hero Section -->
         <section class="hero hero-premium">
+            <div data-rb="silk" data-rb-tone="light" class="rb-silk-host" aria-hidden="true"></div>
             <div class="container">
                 <div class="hero-shell">
                     <div class="hero-content reveal">
@@ -302,7 +304,7 @@
                             Revenue AI for modern practices
                         </div>
 
-                        <h1 class="hero-title">The automated patient <span class="hero-title-accent">operating system</span></h1>
+                        <h1 class="hero-title" data-rb="blur">The automated patient <span class="hero-title-accent">operating system</span></h1>
                         <p class="hero-subtitle">For 1–5 provider independent medical and dental. Mira answers and books on the chart. Healix runs the CRM. Coverage before they sit down. One patient. One thread.</p>
 
                         <div class="hero-cta">
@@ -820,7 +822,7 @@
                 <p class="section-eyebrow">Three ways Vantage grows your practice</p>
                 <h2 class="section-title outcomes-title">More calls answered, more chairs filled, more patients back</h2>
                 <div class="outcomes-grid">
-                    <article class="outcome-card outcome-card--green">
+                    <article class="outcome-card outcome-card--green" data-rb="spotlight" data-rb-spotlight="rgba(255,255,255,0.10)">
                         <div class="outcome-body">
                             <span class="outcome-eyebrow">Capture every call</span>
                             <h3>Your AI front desk answers 24/7</h3>
@@ -832,7 +834,7 @@
                         </div>
                     </article>
 
-                    <article class="outcome-card outcome-card--indigo">
+                    <article class="outcome-card outcome-card--indigo" data-rb="spotlight" data-rb-spotlight="rgba(255,255,255,0.10)">
                         <div class="outcome-body">
                             <span class="outcome-eyebrow">Fill your schedule</span>
                             <h3>Smart follow-ups that fill open slots</h3>
@@ -846,7 +848,7 @@
                         </div>
                     </article>
 
-                    <article class="outcome-card outcome-card--amber">
+                    <article class="outcome-card outcome-card--amber" data-rb="spotlight" data-rb-spotlight="rgba(255,255,255,0.10)">
                         <div class="outcome-body">
                             <span class="outcome-eyebrow">Bring patients back</span>
                             <h3>Reactivate dormant patients on autopilot</h3>
@@ -880,7 +882,7 @@
             <div class="container">
                 <h2 class="section-title">What healthcare providers say</h2>
                 <div class="testimonials-grid">
-                    <div class="testimonial-card">
+                    <div class="testimonial-card" data-rb="spotlight" data-rb-spotlight="rgba(20,83,45,0.08)">
                         <div class="testimonial-content">
                             <p>"Our patients need consistent follow-up, and Vantage handles the recall and scheduling automatically. We've stopped losing established patients to missed calls and gaps in the calendar."</p>
                         </div>
@@ -899,7 +901,7 @@
                         </div>
                     </div>
 
-                    <div class="testimonial-card">
+                    <div class="testimonial-card" data-rb="spotlight" data-rb-spotlight="rgba(20,83,45,0.08)">
                         <div class="testimonial-content">
                             <p>"As a practice owner, every missed call is a missed new patient. Vantage books appointments around the clock, so we capture the after-hours calls we used to lose to voicemail."</p>
                         </div>
@@ -959,13 +961,13 @@
                 <p class="industries-band-kicker">Industries we cover</p>
                 <h2 id="industries-heading" class="industries-band-title">One company. Two practice worlds.</h2>
                 <div class="industries-grid">
-                    <article class="industry-card industry-card--medical">
+                    <article class="industry-card industry-card--medical" data-rb="spotlight" data-rb-spotlight="rgba(20,83,45,0.10)">
                         <p class="industry-card-kicker">Medical &amp; Dental</p>
                         <h3>Independent 1–5 provider practices</h3>
                         <p>Mira, Healix, Aria and eligibility on one patient thread — built for independent medical and dental practices.</p>
                         <a class="industry-card-link" href="revops.html">See the platform →</a>
                     </article>
-                    <article class="industry-card industry-card--law">
+                    <article class="industry-card industry-card--law" data-rb="spotlight" data-rb-spotlight="rgba(134,239,172,0.15)">
                         <p class="industry-card-kicker">Law</p>
                         <h3>Immigration, supervised by the firm</h3>
                         <p>Spoken interview rehearsal grounded in confirmed facts, plus voice intake and a consultation scribe for solo and boutique firms.</p>
@@ -979,7 +981,7 @@
         <section class="cta-section">
             <div class="container">
                 <div class="cta-content">
-                    <h2>Ready to grow your practice?</h2>
+                    <h2 data-rb="split">Ready to grow your practice?</h2>
                     <p>Join medical practices using VantageAI to answer every call, fill their schedule, and keep patients coming back—all on autopilot.</p>
                     <div class="cta-buttons">
                         <button class="btn-primary btn-lg" data-open-lead>Get Started Free</button>
@@ -1054,5 +1056,6 @@
     </footer>
 
     <script src="script.js"></script>
+    <script type="module" defer src="/assets/rb/rb-islands.js?v=1"></script>
 </body>
 </html>

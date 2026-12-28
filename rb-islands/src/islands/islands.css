@@ -1,0 +1,134 @@
+/*
+  Island CSS: Tailwind theme + utilities only. No Preflight.
+  Utilities are nested under .rb-island so they cannot collide with styles.css
+  (.container, etc. on the static pages stay as they are).
+*/
+@layer theme, base, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+
+@source "./**/*.{ts,tsx}";
+@source "../reactbits/**/*.tsx";
+@source "../hooks/**/*.ts";
+
+@layer utilities {
+  .rb-island {
+    @tailwind utilities;
+  }
+}
+
+/* ---- Island chrome (unlayered so it can pause the hero aurora) ---- */
+
+.rb-silk-host {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.rb-silk-host .rb-island,
+.rb-silk-host canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  display: block;
+}
+
+.hero:has([data-rb="silk"].rb-silk-ready)::before {
+  animation: none;
+}
+
+.rb-heading-host {
+  position: relative;
+}
+
+.rb-heading-live {
+  display: block;
+}
+
+.rb-heading-host.rb-heading-swapped .rb-heading-source {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.rb-heading-live .blur-text {
+  display: inline;
+}
+
+.rb-island .inline-flex {
+  display: inline-flex;
+}
+
+.rb-heading-live .hero-title-accent.blur-text,
+.rb-heading-live .hero-title-accent {
+  display: block;
+}
+
+.rb-heading-live .split-parent {
+  visibility: visible !important;
+  max-width: 100%;
+}
+
+[data-rb="spotlight"] {
+  position: relative;
+  overflow: hidden;
+}
+
+.rb-spotlight-root {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+[data-rb="spotlight"] > *:not(.rb-spotlight-root) {
+  position: relative;
+  z-index: 1;
+}
+
+.rb-spotlight-glow {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .rb-spotlight-root {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rb-silk-host,
+  .rb-spotlight-root {
+    display: none !important;
+  }
+
+  .rb-heading-host.rb-heading-swapped .rb-heading-source {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    clip: auto;
+    white-space: inherit;
+  }
+
+  .rb-heading-live {
+    display: none !important;
+  }
+}
