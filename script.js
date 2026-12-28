@@ -787,6 +787,7 @@ function initializeAutoMotion() {
 
     function tag(el, index) {
         if (!el || el.hasAttribute('data-animate') || el.classList.contains('reveal')) return;
+        if (el.hasAttribute('data-rb')) return;
         if (el.closest('.hero')) return; // hero uses .reveal already; avoid a flash
         if (!el.getClientRects().length) return; // skip hidden/zero-box (e.g. inactive tabs)
         el.setAttribute('data-animate', '');
