@@ -1989,9 +1989,13 @@ body {
 
 .footer-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: var(--space-xl);
     margin-bottom: var(--space-2xl);
+}
+
+.footer-column {
+    min-width: 0;
 }
 
 .footer-column h4 {
@@ -2116,6 +2120,10 @@ body {
 
     .compliance-badges {
         grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     }
 }
 
