@@ -778,7 +778,8 @@ function initializeAutoMotion() {
         '.outcomes-grid', '.testimonials-grid', '.feature-grid', '.integration-grid',
         '.footer-grid', '.faq-list', '.proof-band-grid', '.pricing-grid',
         '.chart-grid', '.numbered-features',
-        '.agent-grid', '.agent-benefits', '.agent-cap-list'
+        '.agent-grid', '.agent-benefits', '.agent-cap-list',
+        '.industries-grid', '.cap-grid'
     ];
     const singles = [
         '.section-title', '.section-eyebrow', '.section-label',

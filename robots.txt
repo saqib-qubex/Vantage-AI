@@ -3,8 +3,25 @@
 
 User-agent: *
 Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /index.md
+Allow: /index.html.md
 Disallow: /checkout.html
 Disallow: /pricing_old.html
+Disallow: /demo/
+
+# --- Search ---
+User-agent: Googlebot
+Allow: /
+User-agent: Googlebot-Image
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: DuckDuckBot
+Allow: /
+User-agent: Slurp
+Allow: /
 
 # --- AI / LLM crawlers (explicitly allowed) ---
 # OpenAI / ChatGPT
@@ -18,13 +35,23 @@ Allow: /
 # Anthropic / Claude
 User-agent: ClaudeBot
 Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
 User-agent: Claude-Web
 Allow: /
 User-agent: anthropic-ai
 Allow: /
 
-# Google (Gemini / AI Overviews grounding)
+# Google (Gemini / AI Overviews / grounding)
 User-agent: Google-Extended
+Allow: /
+User-agent: Google-CloudVertexBot
+Allow: /
+User-agent: GoogleOther
+Allow: /
+User-agent: Google-InspectionTool
 Allow: /
 
 # Perplexity
@@ -34,7 +61,17 @@ User-agent: Perplexity-User
 Allow: /
 
 # Apple Intelligence
+User-agent: Applebot
+Allow: /
 User-agent: Applebot-Extended
+Allow: /
+
+# Meta / Facebook
+User-agent: Meta-ExternalAgent
+Allow: /
+User-agent: Meta-ExternalFetcher
+Allow: /
+User-agent: FacebookBot
 Allow: /
 
 # Others
@@ -46,9 +83,26 @@ User-agent: CCBot
 Allow: /
 User-agent: cohere-ai
 Allow: /
-User-agent: Meta-ExternalAgent
+User-agent: MistralAI-User
+Allow: /
+User-agent: YouBot
 Allow: /
 User-agent: DuckAssistBot
 Allow: /
+User-agent: AI2Bot
+Allow: /
+User-agent: Diffbot
+Allow: /
+User-agent: LinkedInBot
+Allow: /
+User-agent: Twitterbot
+Allow: /
+User-agent: Slackbot
+Allow: /
+
+# Agent briefs (llmstxt.org)
+# https://getvantage.tech/llms.txt
+# https://getvantage.tech/llms-full.txt
+# https://getvantage.tech/index.html.md
 
 Sitemap: https://getvantage.tech/sitemap.xml
