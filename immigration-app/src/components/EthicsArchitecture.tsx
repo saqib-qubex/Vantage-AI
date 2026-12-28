@@ -24,12 +24,12 @@ const GUARDRAILS = [
 
 export default function EthicsArchitecture() {
   return (
-    <Section id="ethics" tone="cream">
+    <Section id="ethics" tone="cream" className="isolate">
       <Reveal>
         <Eyebrow>Ethics by design</Eyebrow>
         <h2 className="display-h2 mt-4 max-w-[16ch] text-ink">Guardrails a bar counsel would recognize.</h2>
       </Reveal>
-      <div className="mt-12 grid gap-8 md:grid-cols-3">
+      <div className="relative z-10 mt-12 grid min-w-0 gap-8 md:grid-cols-3">
         {COLUMNS.map(col => (
           <article key={col.title} className="rounded-[18px] border border-border bg-card p-6">
             <h3 className="font-display text-[28px] leading-tight text-ink">{col.title}</h3>
