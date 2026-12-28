@@ -30,6 +30,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="styles.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/rb/rb-islands.css?v=1">
 
     <!-- Structured data -->
     <script type="application/ld+json">
@@ -214,12 +215,13 @@
     <main id="main-content">
         <!-- Hero Section -->
         <section class="hero hero-premium">
+            <div data-rb="silk" data-rb-tone="light" class="rb-silk-host" aria-hidden="true"></div>
             <div class="container">
                 <div class="hero-shell">
                     <div class="hero-content reveal">
                         <p class="section-eyebrow" style="text-align: left;">NOW LIVE</p>
 
-                        <h1 class="hero-title">Know what's covered <span class="hero-title-accent">before they sit down.</span></h1>
+                        <h1 class="hero-title" data-rb="blur">Know what's covered <span class="hero-title-accent">before they sit down.</span></h1>
                         <p class="hero-subtitle">VantageAI checks insurance eligibility from the patient chart. Copay, remaining deductible, in-network vs out of network. On the chart before the visit.</p>
 
                         <div class="hero-cta">
@@ -270,19 +272,19 @@
         <section class="outcomes reveal" id="walkthrough">
             <div class="container">
                 <div class="eligibility-outcomes-grid">
-                    <article class="eligibility-outcome-card">
+                    <article class="eligibility-outcome-card" data-rb="spotlight" data-rb-spotlight="rgba(20,83,45,0.10)">
                         <span class="eligibility-outcome-num">01</span>
                         <h3>Collect the right copay at check-in.</h3>
                         <p>Front desk sees the amount on the chart. No guessing. No we'll bill you later that never gets paid.</p>
                     </article>
 
-                    <article class="eligibility-outcome-card">
+                    <article class="eligibility-outcome-card" data-rb="spotlight" data-rb-spotlight="rgba(20,83,45,0.10)">
                         <span class="eligibility-outcome-num">02</span>
                         <h3>Stop working unpaid visits.</h3>
                         <p>Inactive plan, shown before the patient is roomed. You reschedule or collect instead of eating the visit.</p>
                     </article>
 
-                    <article class="eligibility-outcome-card">
+                    <article class="eligibility-outcome-card" data-rb="spotlight" data-rb-spotlight="rgba(20,83,45,0.10)">
                         <span class="eligibility-outcome-num">03</span>
                         <h3>Send claims that can pay.</h3>
                         <p>Eligibility is the first reason a claim dies. Start the visit with an active policy on the chart.</p>
@@ -324,7 +326,7 @@
         <section class="cta-section">
             <div class="container">
                 <div class="cta-content">
-                    <h2>Ready to grow your practice?</h2>
+                    <h2 data-rb="split">Ready to grow your practice?</h2>
                     <p>Join medical practices using VantageAI to answer every call, fill their schedule, and keep patients coming back—all on autopilot.</p>
                     <div class="cta-buttons">
                         <button class="btn-primary btn-lg" data-open-lead>Get Started Free</button>
@@ -399,5 +401,6 @@
     </footer>
 
     <script src="script.js"></script>
+    <script type="module" defer src="/assets/rb/rb-islands.js?v=1"></script>
 </body>
 </html>

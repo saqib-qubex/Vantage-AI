@@ -30,6 +30,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="styles.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/rb/rb-islands.css?v=1">
+    <style>
+        /* Keep numbered feature columns from expanding the viewport on small phones
+           (pre-existing .feature-grid min-width:auto + 64px padding-left). */
+        @media (max-width: 430px) {
+            .numbered-features .feature-grid,
+            .numbered-features .feature-grid > * { min-width: 0; }
+        }
+    </style>
 
     <!-- Structured data -->
     <script type="application/ld+json">
@@ -273,7 +282,7 @@
             <div class="container">
                 <div class="hero-shell">
                     <div class="hero-content reveal">
-                        <h1 class="hero-title">AI-Native Revenue Operations for Clinical Practices</h1>
+                        <h1 class="hero-title" data-rb="blur">AI-Native Revenue Operations for Clinical Practices</h1>
                         <p class="hero-subtitle">We help clinical practices capture, convert, and retain patient revenue using AI agents that operate across calls, scheduling, messaging, and follow-ups.</p>
 
                         <div class="hero-cta">
@@ -285,7 +294,7 @@
                         </div>
                     </div>
 
-                    <div class="revops-loop reveal" aria-hidden="true">
+                    <div class="revops-loop reveal" aria-hidden="true" data-rb="spotlight" data-rb-spotlight="rgba(20,83,45,0.09)">
                         <span class="revops-loop-label">The RevOps loop</span>
                         <div class="revops-loop-steps">
                             <div class="revops-step">
@@ -738,7 +747,7 @@
         <section class="cta-section">
             <div class="container">
                 <div class="cta-content">
-                    <h2>Ready to stop losing revenue?</h2>
+                    <h2 data-rb="split">Ready to stop losing revenue?</h2>
                     <p>Join our beta and be the first to experience AI-native revenue operations for your clinical practice.</p>
                     <div class="cta-buttons">
                         <button class="btn-primary btn-lg" data-open-lead>Contact Us</button>
@@ -813,5 +822,6 @@
     </footer>
 
     <script src="script.js"></script>
+    <script type="module" defer src="/assets/rb/rb-islands.js?v=1"></script>
 </body>
 </html>
