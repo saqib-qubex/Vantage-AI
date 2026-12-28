@@ -352,33 +352,71 @@ function animateCounter(element) {
 // initializeScrollAnimations();
 
 /**
- * Dropdown Accessibility - Keyboard Navigation
+ * Dropdown Accessibility — click, keyboard, outside-click, Escape.
+ * Hover still opens via CSS; .is-open covers click/keyboard and touch.
  */
 function initializeDropdownAccessibility() {
-    const dropdowns = document.querySelectorAll('.nav-dropdown');
+    const dropdowns = Array.from(document.querySelectorAll('.nav-dropdown'));
+    if (!dropdowns.length) return;
+
+    function setOpen(dropdown, open) {
+        const toggle = dropdown.querySelector('.dropdown-toggle');
+        dropdown.classList.toggle('is-open', open);
+        if (toggle) toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+
+    function closeAll(except) {
+        dropdowns.forEach(dropdown => {
+            if (dropdown !== except) setOpen(dropdown, false);
+        });
+    }
 
     dropdowns.forEach(dropdown => {
         const toggle = dropdown.querySelector('.dropdown-toggle');
         const content = dropdown.querySelector('.dropdown-content');
-
         if (!toggle || !content) return;
 
-        // Keyboard support
-        toggle.addEventListener('keydown', function(e) {
-            if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                content.style.opacity = content.style.opacity === '1' ? '0' : '1';
-                content.style.visibility = content.style.visibility === 'visible' ? 'hidden' : 'visible';
-            }
+        if (!toggle.hasAttribute('aria-expanded')) {
+            toggle.setAttribute('aria-expanded', 'false');
+        }
+        if (!toggle.hasAttribute('aria-haspopup')) {
+            toggle.setAttribute('aria-haspopup', 'true');
+        }
+
+        toggle.addEventListener('click', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            const willOpen = !dropdown.classList.contains('is-open');
+            closeAll();
+            setOpen(dropdown, willOpen);
         });
 
-        // Close on Escape
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') {
-                content.style.opacity = '0';
-                content.style.visibility = 'hidden';
+        toggle.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggle.click();
+            }
+            if (e.key === 'ArrowDown') {
+                e.preventDefault();
+                setOpen(dropdown, true);
+                closeAll(dropdown);
+                const first = content.querySelector('a, button');
+                if (first) first.focus();
             }
         });
+    });
+
+    document.addEventListener('click', function (e) {
+        if (!e.target.closest('.nav-dropdown')) closeAll();
+    });
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape') return;
+        const open = dropdowns.find(d => d.classList.contains('is-open'));
+        if (!open) return;
+        const toggle = open.querySelector('.dropdown-toggle');
+        closeAll();
+        if (toggle) toggle.focus();
     });
 }
 

@@ -116,6 +116,132 @@
     padding-right: 3rem;
 }
 
+/* Industries teaser band (homepage) */
+.industries-band {
+    padding: clamp(4rem, 8vw, 6rem) 0;
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+}
+
+.industries-band-kicker {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+    margin-bottom: 0.75rem;
+}
+
+.industries-band-title {
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--color-text-primary);
+    margin-bottom: 2rem;
+    max-width: 18ch;
+}
+
+.industries-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+.industry-card {
+    border-radius: 22px;
+    padding: 2rem 2.1rem;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--color-border);
+}
+
+.industry-card--medical {
+    background: #ffffff;
+}
+
+.industry-card--law {
+    background: #0f1411;
+    background-image: radial-gradient(120% 80% at 70% 0%, #14532d 0%, #0f1411 62%);
+    border-color: rgba(250, 247, 240, 0.12);
+    color: #faf7f0;
+}
+
+.industry-card-kicker {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 0.85rem;
+}
+
+.industry-card--medical .industry-card-kicker {
+    color: var(--color-primary);
+}
+
+.industry-card--law .industry-card-kicker {
+    color: #86efac;
+}
+
+.industry-card h3 {
+    font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.75rem;
+}
+
+.industry-card--law h3 {
+    font-family: "Instrument Serif", Newsreader, Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(1.85rem, 2.8vw, 2.4rem);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+}
+
+.industry-card p {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+    margin-bottom: 1.5rem;
+    max-width: 36ch;
+}
+
+.industry-card--law p {
+    color: rgba(250, 247, 240, 0.75);
+}
+
+.industry-card-link {
+    margin-top: auto;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.industry-card--medical .industry-card-link {
+    color: var(--color-accent);
+}
+
+.industry-card--law .industry-card-link {
+    color: #faf7f0;
+}
+
+.industry-card-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .industries-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dropdown-content {
+        transition: none;
+        transform: none;
+    }
+}
+
 :root {
     /* Color System - Light Theme (Hello Patient-inspired warm cream + Vantage forest) */
     --color-background: #ffffff;
@@ -267,7 +393,8 @@ body {
     transition: transform var(--transition-fast);
 }
 
-.nav-dropdown:hover .dropdown-toggle i {
+.nav-dropdown:hover .dropdown-toggle i,
+.nav-dropdown.is-open .dropdown-toggle i {
     transform: rotate(180deg);
 }
 
@@ -285,12 +412,90 @@ body {
     transform: translateY(-10px);
     transition: all var(--transition-base);
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    z-index: 60;
 }
 
-.nav-dropdown:hover .dropdown-content {
+.nav-dropdown:hover .dropdown-content,
+.nav-dropdown.is-open .dropdown-content {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
+}
+
+.dropdown-panel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    min-width: 540px;
+    padding: 0.625rem;
+}
+
+.dropdown-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    background: var(--color-surface);
+    color: var(--color-text-primary);
+    text-decoration: none;
+    transition: border-color var(--transition-fast), background var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.dropdown-card:hover {
+    background: #ffffff;
+    border-color: var(--color-border-light);
+    box-shadow: 0 8px 24px rgba(20, 83, 45, 0.08);
+}
+
+.dropdown-card.is-active {
+    border-color: var(--color-primary);
+    box-shadow: inset 3px 0 0 var(--color-primary);
+    background: #ffffff;
+}
+
+.dropdown-card-icon {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: rgba(20, 83, 45, 0.08);
+    color: var(--color-primary);
+    font-size: 0.95rem;
+}
+
+.dropdown-card strong {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.dropdown-card > span {
+    display: block;
+    font-size: 0.8125rem;
+    line-height: 1.45;
+    color: var(--color-text-secondary);
+}
+
+.nav-badge-new {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    background: var(--color-primary);
+    color: #ffffff;
+    font-size: 0.625rem;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.15rem 0.4rem;
+    line-height: 1.2;
 }
 
 .dropdown-item {
@@ -1784,9 +1989,13 @@ body {
 
 .footer-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: var(--space-xl);
     margin-bottom: var(--space-2xl);
+}
+
+.footer-column {
+    min-width: 0;
 }
 
 .footer-column h4 {
@@ -1911,6 +2120,10 @@ body {
 
     .compliance-badges {
         grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     }
 }
 
