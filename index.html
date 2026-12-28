@@ -27,7 +27,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="styles.css" rel="stylesheet">
 
@@ -198,6 +198,25 @@
                         </div>
                     </div>
 
+                    <div class="nav-dropdown industries-dropdown">
+                        <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="industries-menu">
+                            Industries
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="dropdown-content dropdown-panel" id="industries-menu" role="menu">
+                            <a href="/" class="dropdown-card is-active" role="menuitem" aria-current="page">
+                                <span class="dropdown-card-icon" aria-hidden="true"><i class="fas fa-stethoscope"></i></span>
+                                <strong>Medical &amp; Dental</strong>
+                                <span>Automated patient operations for 1–5 provider practices: Mira, Healix, Aria &amp; eligibility.</span>
+                            </a>
+                            <a href="/immigration/" class="dropdown-card" role="menuitem">
+                                <span class="dropdown-card-icon" aria-hidden="true"><i class="fas fa-scale-balanced"></i></span>
+                                <strong>Law · Immigration <em class="nav-badge-new">New</em></strong>
+                                <span>Firm-supervised interview rehearsal, voice intake &amp; consultation scribe for solo and boutique firms.</span>
+                            </a>
+                        </div>
+                    </div>
+
                     <!-- <div class="nav-dropdown">
                         <button class="nav-link dropdown-toggle">
                             Resources
@@ -256,6 +275,11 @@
                 <a href="revops.html#intelligence">AI Assistant</a>
                 <a href="revops.html#control">HIPAA Compliant</a>
                 <a href="insurance-eligibility.html">Insurance Eligibility</a>
+            </div>
+            <div class="mobile-menu-section">
+                <h3>Industries</h3>
+                <a href="/" aria-current="page">Medical &amp; Dental</a>
+                <a href="/immigration/">Law · Immigration</a>
             </div>
             <div class="mobile-menu-section">
                 <a href="pricing.html">Pricing</a>
@@ -930,6 +954,27 @@
             </div>
         </section>
 
+        <section class="industries-band" aria-labelledby="industries-heading">
+            <div class="container">
+                <p class="industries-band-kicker">Industries we cover</p>
+                <h2 id="industries-heading" class="industries-band-title">One company. Two practice worlds.</h2>
+                <div class="industries-grid">
+                    <article class="industry-card industry-card--medical">
+                        <p class="industry-card-kicker">Medical &amp; Dental</p>
+                        <h3>Independent 1–5 provider practices</h3>
+                        <p>Mira, Healix, Aria and eligibility on one patient thread — built for independent medical and dental practices.</p>
+                        <a class="industry-card-link" href="revops.html">See the platform →</a>
+                    </article>
+                    <article class="industry-card industry-card--law">
+                        <p class="industry-card-kicker">Law</p>
+                        <h3>Immigration, supervised by the firm</h3>
+                        <p>Spoken interview rehearsal grounded in confirmed facts, plus voice intake and a consultation scribe for solo and boutique firms.</p>
+                        <a class="industry-card-link" href="/immigration/">Explore Immigration Law →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
         <!-- CTA Section -->
         <section class="cta-section">
             <div class="container">
@@ -975,6 +1020,11 @@
                     <a href="blog/">Blog</a>
                     <a href="sms-consent.html">SMS Consent</a>
                     <a href="privacy.html">Privacy Policy</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Industries</h4>
+                    <a href="/">Medical &amp; Dental</a>
+                    <a href="/immigration/">Immigration Law</a>
                 </div>
                 <div class="footer-column">
                     <h4>Company</h4>

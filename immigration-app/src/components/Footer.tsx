@@ -3,7 +3,7 @@ import { CONTACT_EMAIL, HOME_HREF } from '../lib/cta'
 export default function Footer() {
   return (
     <footer className="border-t border-cream/10 bg-obsidian text-cream">
-      <div className="mx-auto grid max-w-[1200px] gap-10 px-6 py-16 md:grid-cols-4">
+      <div className="mx-auto grid max-w-[1200px] gap-10 px-6 py-16 md:grid-cols-5">
         <div>
           <a href={HOME_HREF} className="focus-dark inline-block">
             <img src="/assets/logowhite.png" alt="VantageAI" height={24} className="h-6 w-auto" />
@@ -33,16 +33,30 @@ export default function Footer() {
           </ul>
         </div>
         <div>
+          <p className="text-[13px] font-medium text-cream">Industries</p>
+          <ul className="mt-3 space-y-2 text-[14px]">
+            <li>
+              <a href="/" className="focus-dark text-cream/70 no-underline hover:text-cream visited:text-cream/70">
+                Medical &amp; Dental
+              </a>
+            </li>
+            <li>
+              <a
+                href="/immigration/"
+                aria-current="page"
+                className="focus-dark text-cream no-underline hover:text-cream visited:text-cream"
+              >
+                Immigration Law
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div>
           <p className="text-[13px] font-medium text-cream">Company</p>
           <ul className="mt-3 space-y-2 text-[14px]">
             <li>
               <a href={HOME_HREF} className="focus-dark text-cream/70 no-underline hover:text-cream visited:text-cream/70">
                 VantageAI home
-              </a>
-            </li>
-            <li>
-              <a href="/immigration/" className="focus-dark text-cream/70 no-underline hover:text-cream visited:text-cream/70">
-                Immigration Law
               </a>
             </li>
             <li>
