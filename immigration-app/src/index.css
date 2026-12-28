@@ -151,6 +151,42 @@
   .faq-item[open] summary::after {
     content: '–';
   }
+
+  /* Rehearsal Stepper: editorial cream palette + a real column gap so the rail never kisses the pane. */
+  .rehearsal-stepper {
+    gap: 2rem;
+    background: var(--card) !important;
+    box-shadow: none !important;
+    border: 1px solid var(--border);
+  }
+
+  @media (min-width: 768px) {
+    .rehearsal-stepper {
+      gap: 2.5rem;
+    }
+  }
+
+  .rehearsal-stepper.flex-row > div:first-of-type {
+    width: 17rem !important;
+    max-width: 17rem !important;
+    flex: 0 0 17rem !important;
+  }
+
+  .rehearsal-stepper.flex-row > div:nth-of-type(2) {
+    padding-left: 0 !important;
+    min-width: 0;
+    flex: 1 1 0%;
+  }
+
+  .rehearsal-stepper [data-layout='rail'] {
+    background: var(--cream);
+  }
+
+  .rehearsal-stepper [data-layout='rail'] [class*='whitespace-nowrap'] {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

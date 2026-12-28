@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, type CSSProperties } from 'react'
 import AssignRoundsMockup from './mockups/AssignRoundsMockup'
 import ConsentConnectMockup from './mockups/ConsentConnectMockup'
 import FactSheetMockup from './mockups/FactSheetMockup'
@@ -71,7 +71,27 @@ export default function RehearsalWalkthrough() {
           backButtonText="Back"
           nextButtonText="Next"
           completeButtonText="Start over"
-          className="!w-full max-w-full"
+          className="rehearsal-stepper !w-full max-w-full"
+          style={
+            {
+              '--stepper-frame': '#F4EFE4',
+              '--stepper-frame-edge': '#E7E1D4',
+              '--stepper-frame-highlight': '#FAF7F0',
+              '--stepper-frame-shadow': 'none',
+              '--stepper-tile': '#FAF7F0',
+              '--stepper-tile-edge': '#E7E1D4',
+              '--stepper-tile-highlight': '#FAF7F0',
+              '--stepper-tile-shadow': 'none',
+              '--stepper-well': '#FAF7F0',
+              '--stepper-track': '#E7E1D4',
+              '--stepper-ink': '#1C1917',
+              '--stepper-muted': '#57534E',
+              '--stepper-faint': '#E7E1D4',
+              '--stepper-solid': '#15803D',
+              '--stepper-solid-ink': '#ffffff',
+              '--stepper-hover-fill': 'rgba(20, 83, 45, 0.06)',
+            } as CSSProperties
+          }
         >
           {STEPS.map(item => (
             <Step key={item.title} title={item.title}>

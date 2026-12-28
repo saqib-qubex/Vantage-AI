@@ -5,8 +5,6 @@ const LINES = [
   { t: '00:18', who: 'Elena Voss', text: 'We met at a conference in Austin, in March 2019.' },
   { t: '00:41', who: 'Officer', text: 'Who proposed, and where were you?' },
   { t: '00:47', who: 'Elena Voss', text: 'Daniel proposed in our kitchen in Oak Park, June 2021.' },
-  { t: '01:08', who: 'Officer', text: 'What color is the bedspread in your bedroom?' },
-  { t: '01:16', who: 'Elena Voss', text: 'Navy. We bought it last winter.' },
 ]
 
 export default function ReviewWorkspace({ compact = false }: { compact?: boolean }) {
@@ -26,7 +24,7 @@ export default function ReviewWorkspace({ compact = false }: { compact?: boolean
       <div className={`grid ${compact ? 'grid-cols-1' : 'grid-cols-1 md:grid-cols-2'}`}>
         <div className="border-cream/10 md:border-r">
           <p className="eyebrow px-4 pt-4 text-[10px] text-mint">Transcript</p>
-          <ol className={`space-y-3 px-4 py-3 ${compact ? 'max-h-56 overflow-hidden' : 'max-h-[340px] overflow-auto'}`}>
+          <ol className="space-y-3 px-4 py-3 pb-5">
             {LINES.map(line => (
               <li key={line.t} className="grid grid-cols-[44px_1fr] gap-3 text-[13px] leading-5">
                 <span className="font-medium tabular-nums text-cream/40">{line.t}</span>
