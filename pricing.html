@@ -30,6 +30,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="styles.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/rb/rb-islands.css?v=1">
 
     <!-- Structured data -->
     <script type="application/ld+json">
@@ -85,6 +86,9 @@
         .pricing-card.is-featured { border-color: var(--color-accent, #3b82f6); box-shadow: 0 0 0 1px var(--color-accent, #3b82f6), 0 20px 60px rgba(59,130,246,.18); background: var(--color-surface-elevated, #1a1a1a); }
 
         .popular-badge { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: var(--color-accent, #3b82f6); color: #fff; font-size: 0.72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 0.4rem 0.85rem; border-radius: 999px; white-space: nowrap; }
+        /* Keep the Most Popular badge outside the spotlight clip. */
+        .pricing-card[data-rb="spotlight"] { overflow: visible; }
+        .pricing-card[data-rb="spotlight"] .popular-badge { position: absolute; z-index: 2; }
 
         .pricing-card .tier-name { font-size: 1.1rem; font-weight: 700; color: var(--color-text-primary, #fff); margin-bottom: 0.35rem; }
         .pricing-card .tier-tagline { font-size: 0.85rem; color: var(--color-text-tertiary, #707070); min-height: 2.4em; margin-bottom: 1.25rem; }
@@ -256,7 +260,7 @@
         <section class="pricing-page">
             <div class="container">
                 <div class="pricing-head">
-                    <h1>Simple, per-call pricing</h1>
+                    <h1 data-rb="blur">Simple, per-call pricing</h1>
                     <p>Pay for the calls your AI front desk answers — nothing more. Every plan includes 24/7 answering, scheduling, and EHR sync.</p>
 
                     <div class="pricing-toggle">
@@ -278,7 +282,7 @@
 
                 <div class="pricing-grid">
                     <!-- Starter -->
-                    <div class="pricing-card">
+                    <div class="pricing-card" data-rb="spotlight" data-rb-spotlight="rgba(20,83,45,0.08)">
                         <div class="tier-name">Starter</div>
                         <div class="tier-tagline">For solo practices getting started with an AI front desk.</div>
                         <div class="price-row">
@@ -303,7 +307,7 @@
                     </div>
 
                     <!-- Growth (Most Popular) -->
-                    <div class="pricing-card is-featured">
+                    <div class="pricing-card is-featured" data-rb="spotlight" data-rb-spotlight="rgba(20,83,45,0.08)">
                         <span class="popular-badge">Most Popular</span>
                         <div class="tier-name">Growth</div>
                         <div class="tier-tagline">For growing practices that never want to miss a patient.</div>
@@ -329,7 +333,7 @@
                     </div>
 
                     <!-- Scale -->
-                    <div class="pricing-card">
+                    <div class="pricing-card" data-rb="spotlight" data-rb-spotlight="rgba(20,83,45,0.08)">
                         <div class="tier-name">Scale</div>
                         <div class="tier-tagline">For multi-provider practices with high call volume.</div>
                         <div class="price-row">
@@ -353,7 +357,7 @@
                     </div>
 
                     <!-- Enterprise -->
-                    <div class="pricing-card">
+                    <div class="pricing-card" data-rb="spotlight" data-rb-spotlight="rgba(20,83,45,0.08)">
                         <div class="tier-name">Enterprise</div>
                         <div class="tier-tagline">For groups and networks with custom requirements.</div>
                         <div class="price-row">
@@ -443,6 +447,7 @@
     </footer>
 
     <script src="script.js"></script>
+    <script type="module" defer src="/assets/rb/rb-islands.js?v=1"></script>
     <script>
         // Monthly / annual billing toggle
         (function () {
