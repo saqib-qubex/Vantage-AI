@@ -2,6 +2,10 @@ import { Eyebrow, Section } from './ui'
 
 const FAQS = [
   {
+    q: 'What does the firm get?',
+    a: 'Interview-ready clients. Consults on the calendar. The consult already written. You keep professional judgment. Never legal advice.',
+  },
+  {
     q: 'Is this legal advice?',
     a: 'No. VantageAI never gives legal advice or predicts outcomes. When a client asks a legal question, the session pauses and flags it for the attorney.',
   },

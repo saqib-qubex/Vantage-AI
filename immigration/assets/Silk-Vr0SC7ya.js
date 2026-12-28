@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-Dl_DZoUm.js";import{gt as t,pt as n}from"./index-6aqxxQZP.js";var r=e(t(),1),i=n(),a=`#version 300 es
+import{n as e}from"./rolldown-runtime-Dl_DZoUm.js";import{gt as t,pt as n}from"./index-CfIg-URR.js";var r=e(t(),1),i=n(),a=`#version 300 es
 in vec2 aPosition;
 void main() {
   gl_Position = vec4(aPosition, 0.0, 1.0);

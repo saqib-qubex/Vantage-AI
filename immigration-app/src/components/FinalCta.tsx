@@ -3,7 +3,7 @@ import { useReducedMotion } from '../hooks/useReducedMotion'
 import SplitText from './reactbits/SplitText'
 import { PrimaryButton, TextLink } from './ui'
 
-const HEADLINE = "Prepare every client the way you'd prepare them yourself."
+const HEADLINE = 'Send every client in interview-ready. Supervised by you.'
 
 export default function FinalCta() {
   const reduce = useReducedMotion()
